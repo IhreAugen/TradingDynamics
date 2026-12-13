@@ -1,0 +1,13 @@
+symbol,month,market,url,sha256,rows,zero
+SOL,11,perp,https://data.binance.vision/data/futures/um/monthly/klines/SOLUSDT/1m/SOLUSDT-1m-2026-11.zip,6b1ab2eb66dc6a549371e61efcb5c4fa32bbb5ea4d2e05da5b17b3c6fbcb2240,43200,0
+SOL,11,spot,https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1m/SOLUSDT-1m-2026-11.zip,e7421c6f7e7be8ac9a067f8fd0bab6af441825fc71f2744d4ca593111c208736,43200,0
+BTC,11,perp,https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip,601a5e0db52ffa41f6738fce8e43c55bf9f2f7dc27b23f2ecc30f49a106c2aba,43200,0
+BTC,11,spot,https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip,3df0dc85c91e2bbfa94ffeeb2ad8892361cd53321858765585f4dac472cf20ab,43200,0
+ETH,11,perp,https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1m/ETHUSDT-1m-2026-11.zip,5eb887fc976aefa7bdffbe2696e31529287ec06e0cf73ea15472c10cac4ea075,43200,0
+ETH,11,spot,https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1m/ETHUSDT-1m-2026-11.zip,3289e7714d09646ee1e7febc5c2c68fe72e16aa1d2cd9a1e17771978ac31d427,43200,0
+XRP,11,perp,https://data.binance.vision/data/futures/um/monthly/klines/XRPUSDT/1m/XRPUSDT-1m-2026-11.zip,deeaabd1fe5195eb587778062a669472a16c15cc30faf621d9ffedbcedb0f12b,43200,0
+XRP,11,spot,https://data.binance.vision/data/spot/monthly/klines/XRPUSDT/1m/XRPUSDT-1m-2026-11.zip,b65c99651d013c464e5451dbb5e4c4ad4240589fcd46c64e119e16fe2f01239a,43200,0
+BNB,11,perp,https://data.binance.vision/data/futures/um/monthly/klines/BNBUSDT/1m/BNBUSDT-1m-2026-11.zip,61e0868b470cb2cd1f10c04e911cf9fde53f31fccd602921b3c9513321f1ce09,43200,0
+BNB,11,spot,https://data.binance.vision/data/spot/monthly/klines/BNBUSDT/1m/BNBUSDT-1m-2026-11.zip,9143164e5da571c675ff63fd96eeabc971cf90ba084c23c14cd1968931f8c619,43200,0
+DOGE,11,perp,https://data.binance.vision/data/futures/um/monthly/klines/DOGEUSDT/1m/DOGEUSDT-1m-2026-11.zip,1e1a3f4352629917f07cdd23d450340d80376fbfbefb20afce2fbc471f2a3010,43200,0
+DOGE,11,spot,https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/1m/DOGEUSDT-1m-2026-11.zip,743f5480f97c40d8b756a13c8292e6a2aa639598a103d276314fd823ea55bfd0,43200,2
