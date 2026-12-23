@@ -37,14 +37,14 @@ design.md 记录 5–10 月实验的预先选择。文中有些诊断在浏览�
 
 ## 消元的完整形式
 
-以白化坐标分拆 $z=Up+Vq$，记 $m_P=U^T m,m_Q=V^T m$，$A=U^TWU,C=V^TWU,D=V^TWV$，$E(u)=\exp[-(I+bD)u/\tau]$。从 $\tau\dot z=bm-(I+bW)z$ 得到
+以白化坐标分拆 $`z=Up+Vq`$，记 $`m_P=U^T m,m_Q=V^T m`$，$`A=U^TWU,C=V^TWU,D=V^TWV`$，$`E(u)=\exp[-(I+bD)u/\tau]`$。从 $`\tau\dot z=bm-(I+bW)z`$ 得到
 
-$$
+```math
 \begin{aligned}
 \tau\dot p(t)={}& b m_P(t)-(I+bA)p(t)-b C^T E(t)q(0) \\
  &+\frac{b^2}{\tau}\int_0^t C^T E(t-s) C p(s)\,ds
  -\frac{b^2}{\tau}\int_0^t C^T E(t-s)m_Q(s)\,ds.
 \end{aligned}
-$$
+```
 
-因此 $K(0)=b^2 C^T C/\tau$，$U^T W^2 U-A^2=C^T C$。这个关系只在固定的同时投影模型下直接成立。verify.py 在额外的非零隐藏初值与非零细源例子上直接数值积分检验。若只改一个常数 b，通常无法同时补偿历史卷积和源项。第 7 页是消去细档的一次计算，没有假定存在跨时间尺度的普适流或不动点。
+因此 $`K(0)=b^2 C^T C/\tau`$，$`U^T W^2 U-A^2=C^T C`$。这个关系只在固定的同时投影模型下直接成立。verify.py 在额外的非零隐藏初值与非零细源例子上直接数值积分检验。若只改一个常数 b，通常无法同时补偿历史卷积和源项。第 7 页是消去细档的一次计算，没有假定存在跨时间尺度的普适流或不动点。
